@@ -27,5 +27,3 @@
 * [[Software]]
 * [[Unit Testing]]
 * [[Branch Development]]
-
-### [[Groups]]
